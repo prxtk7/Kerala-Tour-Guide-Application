@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Itinerary actions: edit the schedule (FR-063), rename (FR-062), delete (FR-065). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_edit"
+        android:title="@string/itinerary_edit_schedule"
+        app:showAsAction="ifRoom|withText" />
+    <item
+        android:id="@+id/action_rename"
+        android:title="@string/itinerary_rename"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_delete"
+        android:title="@string/itinerary_delete"
+        app:showAsAction="never" />
+</menu>

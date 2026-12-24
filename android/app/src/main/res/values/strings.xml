@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kerala Explorer</string>
+
+    <!-- Brand (PRODUCT_REQUIREMENTS §9.3.3) -->
+    <string name="brand_title">Kerala Explorer</string>
+    <string name="brand_tagline">Your Personal Kerala Travel Companion</string>
+    <!-- Signed-in homepage tagline (approved branding). The login screen keeps brand_tagline. -->
+    <string name="home_tagline">Plan Kerala your way</string>
+
+    <!-- Login and registration -->
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_display_name">Display name</string>
+    <string name="auth_log_in">Log in</string>
+    <string name="auth_create_account">Create account</string>
+    <string name="auth_register_title">Create your account</string>
+    <string name="auth_have_account">I already have an account</string>
+    <string name="auth_password_helper">At least 10 characters</string>
+    <string name="auth_progress">Please wait</string>
+    <string name="auth_browse_as_guest">Browse as guest</string>
+    <string name="auth_server_status">Server status (debug)</string>
+
+    <!-- Client-side field checks (TECHNICAL_DESIGN §C4.1) and server validation details -->
+    <string name="field_required">Required</string>
+    <string name="field_email_invalid">Enter a valid email address</string>
+    <string name="field_email_too_long">Email must be at most 254 characters</string>
+    <string name="field_password_too_short">Password must be at least 10 characters</string>
+    <string name="field_password_too_long">Password must be at most 128 characters</string>
+    <string name="field_password_equals_email">Password must be different from your email</string>
+    <string name="field_display_name_too_long">Display name must be at most 60 characters</string>
+    <string name="field_display_name_invalid_characters">Display name contains characters that aren’t allowed</string>
+    <string name="field_invalid">Check this field</string>
+
+    <!-- API error codes (TECHNICAL_DESIGN §C2.4, §C2.5) -->
+    <string name="error_email_already_registered">An account with this email already exists. Log in instead.</string>
+    <string name="error_invalid_credentials">Email or password is incorrect.</string>
+    <string name="error_validation">Some details need to be fixed.</string>
+    <string name="error_rate_limited">Too many attempts. Try again later.</string>
+    <plurals name="error_rate_limited_seconds">
+        <item quantity="one">Too many attempts. Try again in %d second.</item>
+        <item quantity="other">Too many attempts. Try again in %d seconds.</item>
+    </plurals>
+    <plurals name="error_rate_limited_minutes">
+        <item quantity="one">Too many attempts. Try again in %d minute.</item>
+        <item quantity="other">Too many attempts. Try again in %d minutes.</item>
+    </plurals>
+    <string name="error_service_busy">The server is busy. Try again in a moment.</string>
+    <string name="error_service_unavailable">The service is temporarily unavailable. Try again in a moment.</string>
+    <string name="error_unreachable">Can’t reach the server. Check your connection and try again.</string>
+    <string name="error_session_expired">Your session has ended. Log in again.</string>
+    <string name="error_not_found">This destination is no longer available.</string>
+    <string name="error_unexpected">Something went wrong. Try again later.</string>
+    <string name="error_unexpected_code">Something went wrong (HTTP %1$d). Try again later.</string>
+
+    <!-- Android 17 local network permission (TECHNICAL_DESIGN §A4.1) -->
+    <string name="local_network_rationale">This development build reaches the Kerala Explorer server on your local network, so it needs access to nearby devices. Without it, you can’t log in.</string>
+    <string name="local_network_allow">Allow access</string>
+    <string name="local_network_not_now">Not now</string>
+    <string name="local_network_settings_hint">Local network access is turned off for this app, so it can’t reach the server. Allow “Nearby devices” in the app’s settings, then try again.</string>
+
+    <!-- Signed-in screen: the homepage (Homepage Redesign) -->
+    <string name="account_loading">Loading your account…</string>
+    <string name="account_retry">Try again</string>
+    <string name="account_log_out">Log out</string>
+    <!-- Greeting with the account's display name; the plain greeting while it loads or fails. -->
+    <string name="home_greeting">Hello, %1$s</string>
+    <string name="home_greeting_default">Welcome</string>
+    <string name="home_explore">Explore Kerala</string>
+    <string name="home_itineraries">My Itineraries</string>
+    <string name="home_itineraries_detail">Your saved trip plans</string>
+    <string name="home_selection">My Selection</string>
+    <!-- Selection count from the device's selection store, out of its limit (20). -->
+    <!-- "n of 20 selected": the wording is the same for every n, so no plural forms. -->
+    <string name="home_selection_count" xmlns:tools="http://schemas.android.com/tools"
+        tools:ignore="PluralsCandidate">%1$d of %2$d selected</string>
+    <string name="home_preferences">Travel Preferences</string>
+    <string name="home_preferences_detail">Pace, day hours and favourite places</string>
+    <!-- One spoken label per row: title, then the supporting line. -->
+    <string name="home_row_description">%1$s, %2$s</string>
+    <string name="home_account_heading">Account</string>
+
+    <!-- Destination list (FR-020 – FR-022, FR-025) -->
+    <string name="catalogue_title">Destinations</string>
+    <string name="catalogue_guest_subtitle">Browsing as guest</string>
+    <string name="navigate_up">Navigate up</string>
+    <string name="catalogue_search_hint">Search destinations</string>
+    <string name="catalogue_search_too_short">Enter at least 2 characters</string>
+    <string name="catalogue_search_too_long">Use at most 100 characters</string>
+    <string name="catalogue_search_too_many_terms">Use at most 5 words</string>
+    <string name="catalogue_filter_district">District</string>
+    <string name="catalogue_filter_category">Category</string>
+    <string name="catalogue_all_districts">All districts</string>
+    <string name="catalogue_all_categories">All categories</string>
+    <string name="catalogue_loading">Loading destinations…</string>
+    <string name="catalogue_empty_title">No destinations yet</string>
+    <string name="catalogue_empty_message">The destination catalogue is empty. Destinations will appear here once they are published.</string>
+    <string name="catalogue_search_unavailable">Search and filters are unavailable until destinations are published.</string>
+    <string name="catalogue_no_results_title">No matching destinations</string>
+    <string name="catalogue_no_results_message">Try different words or clear the search and filters.</string>
+    <string name="catalogue_clear">Clear search and filters</string>
+    <string name="catalogue_error_title">Couldn’t load destinations</string>
+    <string name="catalogue_retry">Try again</string>
+    <string name="catalogue_load_more_failed">Couldn’t load more destinations.</string>
+    <plurals name="catalogue_result_count">
+        <item quantity="one">%d destination</item>
+        <item quantity="other">%d destinations</item>
+    </plurals>
+    <string name="catalogue_meta">%1$s · %2$s</string>
+    <string name="catalogue_visit_about">About %1$s</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="duration_hours">%1$d h</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="hours_not_verified">Opening hours not verified</string>
+    <string name="hours_unknown">Opening hours unknown</string>
+    <string name="hours_always_open">Open at all times</string>
+
+    <!-- Destination map (FR-030, FR-031, NFR-024) -->
+    <string name="map_open">Map</string>
+    <string name="map_title">Destination map</string>
+    <string name="map_description">Map of Kerala with destination markers</string>
+    <string name="map_loading">Loading destinations…</string>
+    <string name="map_empty">No destinations to show yet. You can still explore the map.</string>
+    <string name="map_style_failed">The map couldn’t load. Check your connection and try again.</string>
+    <string name="map_retry">Try again</string>
+    <string name="map_view_details">View details</string>
+    <string name="map_osm_attribution">© OpenStreetMap contributors</string>
+    <string name="map_link_role">Link</string>
+    <string name="map_osm_attribution_description">© OpenStreetMap contributors. Opens the OpenStreetMap copyright page.</string>
+
+    <!-- Destination details (FR-023, FR-025) -->
+    <string name="detail_title">Destination</string>
+    <string name="detail_not_provided">Not provided</string>
+    <string name="detail_inactive">This destination is no longer listed.</string>
+    <string name="detail_district">District</string>
+    <string name="detail_location">Location</string>
+    <string name="detail_categories">Categories</string>
+    <string name="detail_coordinates">Coordinates</string>
+    <string name="detail_coordinates_value">%1$.3f, %2$.3f</string>
+    <string name="detail_visit">Estimated visit</string>
+    <string name="detail_visit_curated">About %1$s (curated estimate)</string>
+    <string name="detail_visit_default">About %1$s (typical for this category)</string>
+    <string name="detail_visit_unknown">Visit duration unknown</string>
+    <string name="detail_hours">Opening hours</string>
+    <string name="hours_closed">Closed</string>
+    <string name="hours_none_listed">No hours listed</string>
+    <string name="hours_provisional_note">These hours are not verified and may be incomplete.</string>
+    <!-- Planner 1.2: weekly closures published by a cited source, shown apart from the hours status. -->
+    <string name="hours_closed_published">Closed (published by source)</string>
+    <string name="known_closed_days">Closed on %1$s (published by source)</string>
+    <string name="known_closed_days_pair">%1$s and %2$s</string>
+    <string name="known_closed_days_list">%1$s, %2$s</string>
+    <string-array name="known_closed_weekdays">
+        <item>Mondays</item>
+        <item>Tuesdays</item>
+        <item>Wednesdays</item>
+        <item>Thursdays</item>
+        <item>Fridays</item>
+        <item>Saturdays</item>
+        <item>Sundays</item>
+    </string-array>
+    <string name="detail_day_line">%1$s: %2$s</string>
+    <string name="detail_fee">Entry fee</string>
+    <string name="fee_free">Free entry</string>
+    <string name="fee_varies">Entry fee varies</string>
+    <string name="fee_unknown">Entry fee unknown</string>
+    <string name="fee_domestic">Indian adult: ₹%1$d</string>
+    <string name="fee_foreign">Foreign adult: ₹%1$d</string>
+    <string name="fee_domestic_unknown">Indian adult: amount not known</string>
+    <string name="fee_foreign_unknown">Foreign adult: amount not known</string>
+    <string name="fee_paid_amounts_not_listed">Entry fee charged. Amounts by visitor type not confirmed.</string>
+    <!-- Shown under listed amounts: they are as published by a source, not confirmed prices. -->
+    <string name="fee_published_note">Published amounts, not verified as current prices. Check before visiting.</string>
+    <string name="detail_website">Open official website</string>
+    <string name="detail_notes">Notes</string>
+    <string name="detail_source">Source</string>
+    <string name="detail_source_retrieved">%1$s (retrieved %2$s)</string>
+    <string name="detail_open_source">Open source page</string>
+    <string name="detail_last_verified">Last verified</string>
+    <string name="detail_never_verified">Never verified</string>
+    <string name="detail_image_credit">Image: %1$s</string>
+    <string name="detail_image_licence">Licence: %1$s</string>
+    <string name="detail_error_title">Couldn’t load this destination</string>
+    <string name="detail_no_browser">No app on this device can open this link.</string>
+
+    <!-- Travel preferences questionnaire and settings (FR-010, FR-011; TECHNICAL_DESIGN §C5.5, §C5.6) -->
+    <string name="preferences_title">Travel preferences</string>
+    <string name="preferences_onboarding_title">How do you like to travel?</string>
+    <string name="preferences_onboarding_intro">Answer three short questions to get suggestions that fit you. You can skip this and change your answers any time from your account.</string>
+    <string name="preferences_settings_intro">These preferences power “For you” and will fill in new trip plans. You can still change them for each trip.</string>
+    <string name="preferences_categories">Preferred kinds of places</string>
+    <string name="preferences_categories_helper">Choose any, or none (up to 12).</string>
+    <string name="preferences_categories_empty">Categories aren’t available yet. They will appear once destinations are published.</string>
+    <string name="preferences_categories_limit">You can choose up to 12 kinds of places.</string>
+    <string name="preferences_pace">Travel pace</string>
+    <string name="pace_relaxed">Relaxed — fewer places, longer visits</string>
+    <string name="pace_moderate">Moderate — a balanced day</string>
+    <string name="pace_packed">Packed — more places, shorter visits</string>
+    <string name="preferences_day">Usual travel day</string>
+    <string name="preferences_day_start">Start: %1$s</string>
+    <string name="preferences_day_end">End: %1$s</string>
+    <string name="preferences_day_start_description">Day starts at %1$s. Change start time</string>
+    <string name="preferences_day_end_description">Day ends at %1$s. Change end time</string>
+    <string name="preferences_pick_start">Day starts at</string>
+    <string name="preferences_pick_end">Day ends at</string>
+    <string name="preferences_window_order">The day must end after it starts.</string>
+    <string name="preferences_window_too_short">The day must be at least 2 hours long.</string>
+    <string name="preferences_window_too_long">The day can be at most 16 hours long.</string>
+    <string name="preferences_window_invalid">The day must be 2 to 16 hours long and end after it starts.</string>
+    <string name="preferences_save">Save preferences</string>
+    <string name="preferences_skip">Skip for now</string>
+    <string name="preferences_saved">Preferences saved</string>
+    <string name="preferences_loading">Loading your preferences…</string>
+    <string name="preferences_saving">Saving…</string>
+    <string name="preferences_load_failed">Couldn’t load your preferences</string>
+    <string name="preferences_retry">Try again</string>
+    <string name="preferences_unknown_category">One of the chosen kinds of places is no longer available. Reload and choose again.</string>
+    <string name="preferences_reload">Reload</string>
+
+    <!-- "For you" filter (FR-024) -->
+    <string name="for_you">For you</string>
+    <string name="for_you_description">For you: show destinations in your preferred categories</string>
+    <string name="for_you_no_categories">You haven’t chosen preferred kinds of places yet.</string>
+    <string name="for_you_set_preferences">Set preferences</string>
+    <string name="for_you_failed">Couldn’t load your preferences for “For you”.</string>
+    <string name="for_you_log_in">Log in</string>
+    <string name="catalogue_category_for_you">Using your preferred categories</string>
+
+    <!-- Trip selection (FR-040) -->
+    <string name="selection_menu">Selection (%1$d)</string>
+    <string name="selection_menu_description">Your selection, %1$d of 20 destinations</string>
+    <!-- Read for the compact toolbar's selection icon while its count badge is shown. -->
+    <plurals name="selection_menu_badge_description">
+        <item quantity="one">Your selection, %1$d of 20 destinations</item>
+        <item quantity="other">Your selection, %1$d of 20 destinations</item>
+    </plurals>
+    <string name="selection_add">Add to selection</string>
+    <string name="selection_remove">Remove from selection</string>
+    <string name="selection_select_item">Select %1$s for your trip</string>
+    <string name="selection_added">Added %1$s to your selection (%2$d of 20)</string>
+    <string name="selection_removed">Removed %1$s from your selection</string>
+    <string name="selection_full">Your selection is full (20 destinations). Remove one to add another.</string>
+    <string name="selection_title">Your selection</string>
+    <string name="selection_count">%1$d of 20 destinations</string>
+    <string name="selection_empty_title">No destinations selected</string>
+    <string name="selection_empty_message">Add destinations from the list, their details or the map. Your selection stays on this device and is cleared when you log in or log out.</string>
+    <string name="selection_loading">Loading your selection…</string>
+    <string name="selection_error_title">Couldn’t load destination names</string>
+    <string name="selection_unavailable">Destination no longer listed</string>
+    <!-- Name of a selected destination that is no longer listed; the row's note says so. -->
+    <string name="selection_unavailable_name">Destination %1$d</string>
+    <string name="selection_remove_item">Remove %1$s from selection</string>
+    <string name="selection_open_item">Open details of %1$s</string>
+    <!-- Itineraries (Phase 8, M7; FR-050 – FR-067). Every travel time, distance and planned visit
+         length is labelled as an estimate; no text claims a plan is the best possible (FR-056, AC-031). -->
+    <string name="error_itinerary_not_found">This itinerary no longer exists. It may have been deleted.</string>
+    <string name="error_version_conflict">This itinerary was changed somewhere else, for example on another device. Your changes were not saved. Reload it to see the latest version.</string>
+    <string name="error_planner_timeout">Planning took too long and was stopped. Nothing was saved. Try again with fewer destinations or days.</string>
+    <string name="selection_create_itinerary">Create itinerary</string>
+    <string name="selection_create_guest">Itineraries are saved to an account. Log in, then select destinations to create one.</string>
+    <string name="selection_create_none_available">None of these destinations can be planned because they are no longer listed.</string>
+
+    <!-- Request form (FR-050) -->
+    <string name="itinerary_form_title">New itinerary</string>
+    <string name="itinerary_form_intro">Pace and daily hours come from your travel preferences. Change them for this trip if you need to.</string>
+    <string name="itinerary_form_name">Trip name</string>
+    <string name="itinerary_form_default_name">Kerala trip</string>
+    <string name="itinerary_form_dates">Dates</string>
+    <string name="itinerary_form_start_date">Start: %1$s</string>
+    <string name="itinerary_form_end_date">End: %1$s</string>
+    <string name="itinerary_form_start_date_description">Trip starts %1$s. Change start date</string>
+    <string name="itinerary_form_end_date_description">Trip ends %1$s. Change end date</string>
+    <string name="itinerary_form_pick_start_date">Trip starts on</string>
+    <string name="itinerary_form_pick_end_date">Trip ends on</string>
+    <plurals name="itinerary_form_day_count">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="itinerary_form_hours">Usual daily hours</string>
+    <string name="itinerary_form_day_hours">Hours on each day</string>
+    <string name="itinerary_form_day_hours_helper">Change a day’s hours if, for example, you arrive late on the first day.</string>
+    <string name="itinerary_form_day_row">Day %1$d · %2$s\n%3$s</string>
+    <string name="itinerary_form_day_usual">Usual hours</string>
+    <string name="itinerary_form_day_custom">%1$s – %2$s</string>
+    <string name="itinerary_form_day_change">Change hours</string>
+    <string name="itinerary_form_day_change_description">Change hours on day %1$d</string>
+    <string name="itinerary_form_day_reset">Use usual hours</string>
+    <string name="itinerary_form_day_reset_description">Use usual hours on day %1$d</string>
+    <string name="itinerary_form_pick_day_start">Start time on day %1$d</string>
+    <string name="itinerary_form_pick_day_end">End time on day %1$d</string>
+    <string name="itinerary_form_style">Trip style</string>
+    <string name="style_base_camp">Base camp — return to the start point every evening</string>
+    <string name="style_touring">Touring — each day starts where the previous day ended</string>
+    <string name="itinerary_form_pace">Pace</string>
+    <string name="itinerary_form_start">Start location</string>
+    <string name="itinerary_form_start_label">Start location name</string>
+    <string name="itinerary_form_start_label_helper">For example, your hotel or arrival station</string>
+    <string name="itinerary_form_start_none">No start point chosen yet.</string>
+    <string name="itinerary_form_start_point">Start point: %1$.5f, %2$.5f</string>
+    <string name="itinerary_form_pick_on_map">Pick on map</string>
+    <string name="itinerary_form_use_destination">Use a selected destination</string>
+    <string name="itinerary_form_use_destination_title">Start at</string>
+    <string name="itinerary_form_destinations">Destinations</string>
+    <string name="itinerary_form_destinations_helper">If not everything fits, high-priority destinations are planned first.</string>
+    <string name="itinerary_form_high_priority">High priority</string>
+    <string name="itinerary_form_high_priority_description">High priority for %1$s</string>
+    <string name="itinerary_form_checked">Checked</string>
+    <string name="itinerary_form_not_checked">Not checked</string>
+    <!-- FR-041 (prototype form): straight-line distance only; never a road or travel distance. -->
+    <string name="itinerary_form_direct_distance">Approx. direct distance from the start: %1$s</string>
+    <string name="itinerary_form_direct_distance_description">%1$s: approximate direct distance from the start point %2$s, in a straight line, not a road distance</string>
+    <string name="itinerary_form_direct_distance_note">Approx. direct distance is measured in a straight line from the start point. It is not a road distance; the journey by road is longer.</string>
+    <string name="itinerary_form_direct_distance_none">Choose a start point to see the approximate direct distance to each destination.</string>
+    <string name="itinerary_form_left_out">Destinations that are no longer listed are left out.</string>
+    <string name="itinerary_form_generate">Create itinerary</string>
+    <string name="itinerary_form_generating">Planning your trip…</string>
+    <!-- Back while generating: leaving stops this device waiting; it does not undo a save. -->
+    <string name="itinerary_form_leave_title">Still creating your itinerary</string>
+    <string name="itinerary_form_leave_message">If you leave now, the itinerary may still be created and saved to your account. Your selected destinations will be kept, so check Your itineraries before creating it again.</string>
+    <string name="itinerary_form_leave">Leave</string>
+    <string name="itinerary_form_keep_waiting">Keep waiting</string>
+    <string name="itinerary_form_loading">Loading your preferences and selection…</string>
+    <string name="itinerary_form_load_failed">Couldn’t prepare the form</string>
+    <string name="itinerary_form_fix">Some details need to be fixed. Check the messages below.</string>
+    <string name="itinerary_problem_title_missing">Enter a trip name.</string>
+    <string name="itinerary_problem_title_too_long">Use at most 100 characters.</string>
+    <string name="itinerary_problem_start_in_past">The trip can’t start before today.</string>
+    <string name="itinerary_problem_start_too_far">The trip must start within a year.</string>
+    <string name="itinerary_problem_end_before_start">The end date must be on or after the start date.</string>
+    <string name="itinerary_problem_trip_too_long">A trip can be at most 14 days.</string>
+    <string name="itinerary_problem_override_window">Each day’s hours must be 2 to 16 hours long and end after they start.</string>
+    <string name="itinerary_problem_start_missing">Choose a start point on the map or use a selected destination.</string>
+    <string name="itinerary_problem_label_missing">Name the start location.</string>
+    <string name="itinerary_problem_label_too_long">Use at most 120 characters.</string>
+    <string name="itinerary_problem_outside_area">The start point must be in Kerala.</string>
+    <string name="itinerary_problem_no_destinations">Your selection has no destinations that can be planned. Add destinations first.</string>
+    <string name="itinerary_problem_too_many">An itinerary can include at most 20 destinations.</string>
+    <string name="itinerary_problem_destination_unavailable">A destination is no longer available. Remove it from your selection and try again.</string>
+
+    <!-- Start-point map pin -->
+    <string name="picker_title">Choose start point</string>
+    <string name="picker_instructions">Move the map so the pin marks your start point.</string>
+    <string name="picker_confirm">Use this point</string>
+    <string name="picker_outside">This point is outside Kerala. Move the map into Kerala.</string>
+    <string name="picker_description">Map for choosing the start point. The pin is at the centre of the map.</string>
+    <string name="picker_point">Pin at %1$.5f, %2$.5f</string>
+
+    <!-- Saved itineraries (FR-060) -->
+    <string name="itineraries_title">Your itineraries</string>
+    <string name="itineraries_loading">Loading your itineraries…</string>
+    <string name="itineraries_empty_title">No itineraries yet</string>
+    <string name="itineraries_empty_message">Select destinations, then choose “Create itinerary” on your selection.</string>
+    <string name="itineraries_open_selection">Open your selection</string>
+    <string name="itineraries_error_title">Couldn’t load your itineraries</string>
+    <string name="itineraries_load_more_failed">Couldn’t load more itineraries.</string>
+    <string name="itinerary_dates">%1$s – %2$s</string>
+    <string name="itinerary_stop_counts">Scheduled: %1$d · Not scheduled: %2$d</string>
+    <string name="itinerary_style_base_camp">Base camp</string>
+    <string name="itinerary_style_touring">Touring</string>
+    <string name="itinerary_pace_relaxed">Relaxed pace</string>
+    <string name="itinerary_pace_moderate">Moderate pace</string>
+    <string name="itinerary_pace_packed">Packed pace</string>
+    <string name="itinerary_meta">%1$s · %2$s</string>
+
+    <!-- Feasibility (FR-051, FR-063): text and icon, never colour alone -->
+    <string name="feasibility_feasible">No problems found</string>
+    <string name="feasibility_warnings">Works, with warnings</string>
+    <string name="feasibility_infeasible">Has problems to fix</string>
+    <string name="feasibility_unknown">Status not available</string>
+    <string name="feasibility_feasible_message">Every visit fits its day. Check any notes below.</string>
+    <string name="feasibility_warnings_message">The plan fits its days, but some details are uncertain. Check the warnings on each day and stop.</string>
+    <string name="feasibility_infeasible_message">Some visits break opening hours or day limits. Edit the schedule to fix the problems marked below.</string>
+
+    <!-- Itinerary day view (FR-052, FR-056, FR-061) -->
+    <string name="itinerary_title">Itinerary</string>
+    <string name="itinerary_loading">Loading itinerary…</string>
+    <string name="itinerary_error_title">Couldn’t load this itinerary</string>
+    <!-- Completion after generation (FR-055). -->
+    <string name="itinerary_created_saved">Itinerary created and saved to your account.</string>
+    <string name="itinerary_view_my_itineraries">View My Itineraries</string>
+    <string name="itinerary_heuristic_note">This plan comes from a heuristic planner: a practical schedule that meets your constraints, not a guaranteed best plan.</string>
+    <string name="itinerary_estimates_banner">Est. = estimate. Travel times and distances are estimated from the straight-line distance between places. They are not road travel times, and real journeys can take longer. Visit lengths are estimates too.</string>
+    <string name="itinerary_totals">Est. travel in total: %1$s · Est. %2$s</string>
+    <string name="itinerary_day_title">Day %1$d · %2$s</string>
+    <string name="itinerary_day_hours">Hours %1$s – %2$s</string>
+    <string name="itinerary_day_start_point">Starts from %1$s</string>
+    <string name="itinerary_day_times">Leave %1$s · Back or finished by %2$s</string>
+    <string name="itinerary_day_empty">Nothing is planned for this day.</string>
+    <string name="itinerary_day_map">Day map</string>
+    <string name="itinerary_day_map_description">Map of day %1$d</string>
+    <string name="itinerary_est_badge">Est.</string>
+    <string name="itinerary_leg_from">From %1$s: %2$s · %3$s</string>
+    <string name="itinerary_leg_return">Back to %1$s: %2$s · %3$s</string>
+    <string name="itinerary_leg_previous_stop">the previous stop</string>
+    <string name="itinerary_leg_no_route">No route available from %1$s</string>
+    <string name="itinerary_leg_description">Estimated travel from %1$s: about %2$s and %3$s, from straight-line distance, not a road travel time</string>
+    <string name="itinerary_leg_return_description">Estimated travel back to %1$s: about %2$s and %3$s, from straight-line distance, not a road travel time</string>
+    <string name="itinerary_leg_measured_description">Travel from %1$s: %2$s and %3$s</string>
+    <string name="distance_km">%1$.1f km</string>
+    <string name="distance_m">%1$d m</string>
+    <string name="itinerary_stop_number">%1$d</string>
+    <string name="itinerary_stop_number_description">Stop %1$d</string>
+    <string name="itinerary_arrive">Arrive %1$s</string>
+    <string name="itinerary_wait">Est. wait %1$s for opening</string>
+    <string name="itinerary_visit_window">Visit %1$s – %2$s</string>
+    <string name="itinerary_visit_length">Est. visit length: %1$s</string>
+    <string name="itinerary_visit_length_yours">Visit length you set: %1$s</string>
+    <string name="itinerary_visit_listed">Listed visit estimate for this place: about %1$s (%2$s). This trip plans a different length.</string>
+    <string name="itinerary_visit_basis_curated">curated estimate</string>
+    <string name="itinerary_visit_basis_default">typical for its category</string>
+    <string name="itinerary_high_priority">High priority</string>
+    <string name="hours_verified">Opening hours verified</string>
+    <string name="itinerary_open_details">Details</string>
+    <string name="itinerary_open_details_description">Open details of %1$s</string>
+    <string name="itinerary_unscheduled_title">Not scheduled (%1$d)</string>
+    <string name="itinerary_unscheduled_helper">These destinations are not in any day. You can move them into a day by editing the schedule.</string>
+
+    <!-- Issue severities and messages (TECHNICAL_DESIGN §C9.1; ITINERARY_ENGINE) -->
+    <string name="severity_info">Note</string>
+    <string name="severity_warning">Warning</string>
+    <string name="severity_violation">Problem</string>
+    <string name="issue_line">%1$s: %2$s</string>
+    <string name="issue_visit_duration_defaulted">The visit length is the typical length for this kind of place, not one curated for this destination.</string>
+    <string name="issue_visit_duration_capped">The planned visit is limited to 10 hours. The relaxed-pace duration would be longer.</string>
+    <string name="issue_waited_for_opening">You arrive before it opens and wait.</string>
+    <string name="issue_day_already_ended">Less than an hour of this day was left when the plan was made, so nothing is planned for it.</string>
+    <string name="issue_hours_unverified">Opening hours are not verified. Check them before visiting.</string>
+    <string name="issue_hours_unknown">Opening hours are unknown. Check them before visiting.</string>
+    <string name="issue_outside_listed_hours">The visit falls outside the listed, unverified hours.</string>
+    <string name="issue_travel_time_estimated">Travel time is estimated from straight-line distance. It is not a road travel time.</string>
+    <string name="issue_destination_inactive">This destination is no longer listed.</string>
+    <string name="issue_closed_on_day">It is closed on this day.</string>
+    <string name="issue_closes_before_visit_ends">It closes before the visit ends.</string>
+    <string name="issue_wait_too_long">The wait for opening is very long.</string>
+    <string name="issue_no_route">No route is available for this part of the journey.</string>
+    <string name="issue_day_window_exceeded">This day’s plan runs past the end of its hours.</string>
+    <string name="issue_other">Check this stop before visiting.</string>
+
+    <!-- Unscheduled reasons (FR-053) -->
+    <string name="reason_user">You moved this out of the schedule.</string>
+    <string name="reason_closed_on_all_trip_days">Closed on every day of the trip.</string>
+    <string name="reason_visit_longer_than_opening">The visit is longer than its opening hours on any trip day.</string>
+    <string name="reason_visit_longer_than_day">The visit is longer than the hours of any trip day.</string>
+    <string name="reason_unreachable">It can’t be reached from the start location.</string>
+    <string name="reason_too_far_for_day">Too far to visit and still fit within a day.</string>
+    <string name="reason_insufficient_time">Not enough time on the trip days for this one.</string>
+    <string name="reason_other">It could not be fitted into the trip.</string>
+
+    <!-- Rename and delete (FR-062, FR-065) -->
+    <string name="itinerary_edit_schedule">Edit schedule</string>
+    <string name="itinerary_rename">Rename</string>
+    <string name="itinerary_delete">Delete</string>
+    <string name="itinerary_rename_title">Rename itinerary</string>
+    <string name="itinerary_renamed">Itinerary renamed</string>
+    <string name="itinerary_delete_title">Delete this itinerary?</string>
+    <string name="itinerary_delete_message">“%1$s” will be deleted from your account. This can’t be undone.</string>
+    <string name="itinerary_deleted">Itinerary deleted</string>
+    <string name="itinerary_working">Saving…</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Schedule editor (FR-063, FR-067) -->
+    <string name="edit_title">Edit schedule</string>
+    <string name="edit_intro">Change the order, days, visit lengths or daily hours, then save. The server keeps your order and recalculates the estimated times.</string>
+    <string name="edit_day_title">Day %1$d · %2$s</string>
+    <string name="edit_day_hours">Hours %1$s – %2$s</string>
+    <string name="edit_day_hours_description">Hours on day %1$d: %2$s to %3$s. Change hours</string>
+    <string name="edit_day_empty">No stops on this day.</string>
+    <string name="edit_move_up">Earlier</string>
+    <string name="edit_move_down">Later</string>
+    <string name="edit_stop_position_description">%1$s, stop %2$d of %3$d on day %4$d. %5$s</string>
+    <string name="edit_stop_unscheduled_description">%1$s, not scheduled. %2$s</string>
+    <string name="edit_stop_removed_description">%1$s. %2$s</string>
+    <string name="edit_move_up_description">Move %1$s earlier</string>
+    <string name="edit_move_down_description">Move %1$s later</string>
+    <string name="edit_move_day">Move to day</string>
+    <string name="edit_move_day_description">Move %1$s to another day</string>
+    <string name="edit_move_day_title">Move %1$s to</string>
+    <string name="edit_unschedule">Unschedule</string>
+    <string name="edit_unschedule_description">Move %1$s out of the schedule</string>
+    <string name="edit_remove">Remove</string>
+    <string name="edit_remove_description">Remove %1$s from the itinerary</string>
+    <string name="edit_visit">Visit length</string>
+    <string name="edit_visit_description">Change visit length of %1$s</string>
+    <string name="edit_visit_title">Visit length for %1$s</string>
+    <string name="edit_visit_hint">Minutes (10–600)</string>
+    <string name="edit_visit_reset">Use planned length</string>
+    <string name="edit_visit_invalid">Enter 10 to 600 minutes.</string>
+    <string name="edit_visit_planned">Planned visit: Est. %1$s</string>
+    <string name="edit_visit_yours">Your visit length: %1$s</string>
+    <string name="edit_visit_new">New visit length: %1$s (not saved yet)</string>
+    <string name="edit_visit_after_save">The visit length is estimated when you save.</string>
+    <string name="edit_visit_reset_pending">Back to the planned length (not saved yet)</string>
+    <string name="edit_unscheduled_title">Not scheduled</string>
+    <string name="edit_unscheduled_empty">Every destination is scheduled.</string>
+    <string name="edit_add_to_day">Add to a day</string>
+    <string name="edit_add_to_day_description">Add %1$s to a day</string>
+    <string name="edit_add_to_day_title">Add %1$s to</string>
+    <string name="edit_removed_title">Removed when you save</string>
+    <string name="edit_restore">Undo remove</string>
+    <string name="edit_restore_description">Keep %1$s in the itinerary</string>
+    <string name="edit_cannot_remove_last">An itinerary needs at least one destination.</string>
+    <string name="edit_save">Save changes</string>
+    <string name="edit_saving">Saving and recalculating times…</string>
+    <string name="edit_saved">Schedule saved. Times were recalculated.</string>
+    <string name="edit_no_changes">There are no changes to save.</string>
+    <string name="edit_discard_title">Discard changes?</string>
+    <string name="edit_discard_message">Your schedule changes haven’t been saved.</string>
+    <string name="edit_discard">Discard</string>
+    <string name="edit_keep_editing">Keep editing</string>
+    <string name="edit_conflict_title">Itinerary changed elsewhere</string>
+    <string name="edit_reload_latest">Reload latest</string>
+    <string name="edit_error_window">Each day must be 2 to 16 hours long and end after it starts.</string>
+    <string name="edit_error_window_day">Day %1$d: the hours must be 2 to 16 hours long and end after they start.</string>
+    <string name="edit_error_past_midnight">Too much is planned on day %1$d: it would run past midnight. Move or remove stops from that day.</string>
+    <string name="edit_error_out_of_date">The itinerary’s stops have changed since you opened it. Reload it and edit again.</string>
+    <string name="edit_pick_day_start">Start time on day %1$d</string>
+    <string name="edit_pick_day_end">End time on day %1$d</string>
+
+    <!-- Day map (FR-033, NFR-024) -->
+    <string name="day_map_title">Map of day %1$d</string>
+    <string name="day_map_note">Numbers show the visiting order. Straight lines join the stops in order; they are not road routes.</string>
+    <plurals name="day_map_description">
+        <item quantity="one">Map of day %1$d with %2$d numbered stop and straight lines, not road routes</item>
+        <item quantity="other">Map of day %1$d with %2$d numbered stops joined by straight lines, not road routes</item>
+    </plurals>
+    <string name="day_map_start_marker">S</string>
+    <string name="day_map_start">S: start point, %1$s</string>
+    <string name="day_map_stop">%1$d: %2$s</string>
+</resources>

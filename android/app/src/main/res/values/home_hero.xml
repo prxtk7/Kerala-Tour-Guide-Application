@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Homepage hero photograph (local debug builds only, see drawable-nodpi/home_hero_*.xml).
+     Portrait phones use the 9:16 derivative; landscape and ≥ 600 dp screens the 16:9 frame.
+     The focus point (fractions of the image) is the houseboat; AccountActivity scales the image
+     to cover the hero and centres that point in the photo window, as far as the edges allow. -->
+<resources>
+    <item name="home_hero_photo" type="drawable">@drawable/home_hero_portrait</item>
+    <fraction name="home_hero_focus_x">55%</fraction>
+    <fraction name="home_hero_focus_y">64%</fraction>
+    <dimen name="home_hero_window_height">300dp</dimen>
+</resources>

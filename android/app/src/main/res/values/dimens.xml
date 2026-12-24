@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="auth_panel_corner_radius">18dp</dimen>
+    <dimen name="auth_panel_elevation">4dp</dimen>
+    <dimen name="auth_panel_padding">24dp</dimen>
+    <dimen name="touch_target_min">48dp</dimen>
+    <!-- Homepage (Homepage Redesign): one top-aligned column, at most 600 dp wide. -->
+    <dimen name="home_content_max_width">600dp</dimen>
+    <dimen name="home_side_margin">24dp</dimen>
+    <dimen name="home_primary_action_height">56dp</dimen>
+    <dimen name="home_row_min_height">72dp</dimen>
+    <dimen name="home_group_corner_radius">16dp</dimen>
+</resources>

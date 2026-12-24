@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- PRODUCT_REQUIREMENTS §9.3.3: brand above the panel in portrait; inside it in landscape
+         or at ≥ 600 dp width. -->
+    <bool name="login_brand_in_panel">true</bool>
+</resources>

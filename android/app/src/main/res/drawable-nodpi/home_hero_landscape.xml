@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fallback for the homepage hero photograph: plain AMOLED black. By owner decision the
+     homepage photograph files are not in the repository (PRODUCT_REQUIREMENTS §9.2,
+     DEVELOPMENT_PLAN Q-04). Local debug builds override this file with the git-ignored
+     src/debug/res/drawable-nodpi/home_hero_landscape.jpg; release builds never contain it. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/ke_black" />
+</shape>

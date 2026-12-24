@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- Opens the destination map (FR-030). -->
+    <item
+        android:id="@+id/action_map"
+        android:icon="@drawable/ic_map"
+        android:title="@string/map_open"
+        app:showAsAction="ifRoom|withText" />
+    <!-- Opens the trip selection (FR-040); the title carries the count. -->
+    <item
+        android:id="@+id/action_selection"
+        android:title="@string/selection_title"
+        app:showAsAction="always|withText" />
+</menu>

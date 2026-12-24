@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Material Symbols "chevron_right" (Outlined, 24 px file), Apache License 2.0, from
+     google/material-design-icons: symbols/android/chevron_right/materialsymbolsoutlined/chevron_right_24px.xml
+     (path data unchanged). Homepage rows: opens another screen; mirrored in RTL. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="960"
+    android:viewportHeight="960"
+    android:tint="?attr/colorControlNormal"
+    android:autoMirrored="true">
+  <path
+      android:fillColor="@android:color/white"
+      android:pathData="M504,480L320,296L376,240L616,480L376,720L320,664L504,480Z"/>
+</vector>

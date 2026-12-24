@@ -1,0 +1,14 @@
+code,name,default_visit_minutes,display_order
+BEACH,Beach,90,1
+BACKWATER,Backwaters,120,2
+HILL_STATION,Hill Station,120,3
+WILDLIFE,Wildlife & Nature,180,4
+WATERFALL,Waterfall,60,5
+LAKE_DAM,Lake & Dam,60,6
+PARK_GARDEN,Park & Garden,60,7
+HERITAGE,Heritage Site,60,8
+MUSEUM,Museum,60,9
+PLACE_OF_WORSHIP,Place of Worship,30,10
+ART_CULTURE,Art & Culture,90,11
+PLANTATION,Plantation,90,12
+ADVENTURE,Adventure,120,13

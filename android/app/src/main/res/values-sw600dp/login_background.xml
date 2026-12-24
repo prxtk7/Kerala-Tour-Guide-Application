@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablets and unfolded foldables, either orientation: the 16:9 frame. (Smallest width outranks
+     orientation, so this also wins over values-land.) -->
+<resources>
+    <item name="login_background_photo" type="drawable">@drawable/login_background_landscape</item>
+</resources>

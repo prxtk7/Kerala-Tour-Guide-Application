@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Login: uniform 60 % black over the background photograph. White text then has at least
+     5.7:1 contrast even over a pure-white pixel (WCAG AA needs 4.5:1); ThemeInstrumentedTest
+     measures the rendered pixels. The form panel is opaque and is not affected. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#99000000" />
+</shape>

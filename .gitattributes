@@ -1,0 +1,7 @@
+# Curated data stays byte-stable (UTF-8, LF) on every platform; recorded SHA-256 checksums depend on it.
+*.csv text eol=lf
+
+# Gradle wrapper scripts keep their platform line endings; the wrapper JAR is binary.
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary

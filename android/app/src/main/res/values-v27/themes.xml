@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 27+: light (white) navigation-bar icons as well, over the always-dark screens.
+         Only the app theme is overridden here; every colour role comes from
+         Base.Theme.KeralaExplorer in values/themes.xml. -->
+    <style name="Theme.KeralaExplorer" parent="Base.Theme.KeralaExplorer">
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

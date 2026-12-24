@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Theme text colour (secondary): @color/ke_text_secondary, at 38 % when disabled (Material guidance). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:alpha="0.38" android:color="@color/ke_text_secondary" android:state_enabled="false" />
+    <item android:color="@color/ke_text_secondary" />
+</selector>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Day map (FR-033): numbered stops joined in visiting order by straight lines that are not road
+     routes, the start point, a visible linked OpenStreetMap credit (NFR-024), and the same order
+     as text for TalkBack users. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:navigationContentDescription="@string/navigate_up"
+        app:navigationIcon="?attr/homeAsUpIndicator" />
+
+    <TextView
+        android:id="@+id/note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawablePadding="8dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="8dp"
+        android:text="@string/day_map_note"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        app:drawableStartCompat="@drawable/ic_info" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2">
+
+        <org.maplibre.android.maps.MapView
+            android:id="@+id/mapView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <TextView
+            android:id="@+id/mapError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="top"
+            android:layout_margin="12dp"
+            android:accessibilityLiveRegion="polite"
+            android:background="@drawable/bg_map_attribution"
+            android:padding="12dp"
+            android:text="@string/map_style_failed"
+            android:textColor="@color/map_attribution_text"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/osmAttribution"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end"
+            android:layout_margin="8dp"
+            android:background="@drawable/bg_map_attribution"
+            android:clickable="true"
+            android:contentDescription="@string/map_osm_attribution_description"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="@dimen/touch_target_min"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="@string/map_osm_attribution"
+            android:textColor="@color/map_attribution_text"
+            android:textSize="12sp" />
+    </FrameLayout>
+
+    <!-- The visiting order as text; a third of the height, scrolling with large text. -->
+    <ScrollView
+        android:id="@+id/legendScroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/legend"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingMultiplier="1.2"
+            android:padding="16dp"
+            android:textAppearance="?attr/textAppearanceBodyMedium" />
+    </ScrollView>
+</LinearLayout>

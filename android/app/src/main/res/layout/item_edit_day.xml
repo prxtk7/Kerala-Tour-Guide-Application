@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A day in the editor: title and its hours, which can be changed. The title and the error are
+     their own TalkBack items, so the title is announced as a heading. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingTop="20dp"
+    android:paddingBottom="4dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusable="true"
+        android:textAppearance="?attr/textAppearanceTitleLarge" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/hoursButton"
+        style="?attr/materialButtonOutlinedStyle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:minHeight="@dimen/touch_target_min" />
+
+    <TextView
+        android:id="@+id/windowError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:focusable="true"
+        android:drawablePadding="8dp"
+        android:text="@string/edit_error_window"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        android:textColor="?attr/colorError"
+        android:visibility="gone"
+        app:drawableStartCompat="@drawable/ic_error" />
+</LinearLayout>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Homepage (activity_account.xml) rows only; the global theme is unchanged. -->
+<resources>
+    <!-- One row of the grouped list: a single focusable, clickable target at least 72 dp tall
+         (AccountActivity gives it one spoken label and the Button role). The ripple shows the
+         pressed state and the focus highlight the keyboard / D-pad focus. -->
+    <style name="Widget.KeralaExplorer.HomeRow" parent="">
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:minHeight">@dimen/home_row_min_height</item>
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+    </style>
+
+    <!-- Leading icon: decorative (the label says the same), secondary text colour. -->
+    <style name="Widget.KeralaExplorer.HomeRow.Icon" parent="">
+        <item name="android:importantForAccessibility">no</item>
+        <item name="tint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="Widget.KeralaExplorer.HomeRow.Text" parent="">
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">16dp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="Widget.KeralaExplorer.HomeRow.Title" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:textColor">?android:attr/textColorPrimary</item>
+    </style>
+
+    <style name="Widget.KeralaExplorer.HomeRow.Detail" parent="">
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?android:attr/textColorTertiary</item>
+    </style>
+
+    <!-- Trailing chevron: decorative affordance, muted. -->
+    <style name="Widget.KeralaExplorer.HomeRow.Chevron" parent="">
+        <item name="android:importantForAccessibility">no</item>
+        <item name="tint">@color/ke_text_muted</item>
+    </style>
+
+    <!-- Divider between rows, inset to line up with the labels (16 + 24 + 16 dp). -->
+    <style name="Widget.KeralaExplorer.HomeRow.Divider" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginStart">56dp</item>
+        <item name="android:background">@color/ke_divider</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+</resources>

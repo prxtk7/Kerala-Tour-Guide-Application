@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug-only overlay. On API 24+ a network security config takes precedence over
+     android:usesCleartextTraffic, so cleartext is limited to the hosts listed there. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Android 17 local network protection: apps targeting API 37 need this runtime
+         permission to reach 10.0.2.2, which is on the emulator's local subnet. Release
+         builds talk only to a public HTTPS host and do not declare it. -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK" />
+
+    <application android:networkSecurityConfig="@xml/network_security_config">
+
+        <!-- Server-status screen (M1), debug builds only; opened from login. -->
+        <activity
+            android:name=".ui.health.HealthActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>

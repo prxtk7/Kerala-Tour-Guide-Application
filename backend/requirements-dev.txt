@@ -1,0 +1,23 @@
+# Locked development environment = runtime lock + test tooling.
+#
+# Source of truth for allowed ranges: pyproject.toml [project.optional-dependencies] dev.
+#
+# Install (development, inside backend/.venv):
+#   python -m pip install -r requirements-dev.txt
+#   python -m pip install -e . --no-deps
+#
+# Regenerate after changing pyproject.toml: as in requirements.txt, but install
+# ".[dev]" into a fresh Python 3.13 venv and keep only the packages that are not
+# already pinned in requirements.txt.
+-r requirements.txt
+
+colorama==0.4.6 ; sys_platform == "win32"
+coverage==7.18.0
+httpcore2==2.16.2
+httpx2==2.16.2
+iniconfig==2.3.1
+packaging==26.3
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+truststore==0.10.5

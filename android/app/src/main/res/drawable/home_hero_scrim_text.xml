@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Homepage hero: scrim behind the brand, greeting and tagline, top to bottom 82 % → 62 %
+     black. 82 % keeps the tiger-orange brand label at ≥ 4.5:1 over the brightest sky; the
+     tagline (#E0E0E0) needs ≥ 55 % anywhere in the band. HomeInstrumentedTest measures the
+     rendered pixels. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="#9E000000"
+        android:startColor="#D1000000"
+        android:type="linear" />
+</shape>

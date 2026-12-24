@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pin for a selected destination on the destination map: the conventional map-pin outline
+    (after the Material "place" icon, Apache 2.0) with a solid head, so the white position number
+    drawn by the map's symbol layer sits inside it. The white outline keeps the pin visible on
+    dark and green map areas. The tip is at the bottom centre of the image; the head's centre is
+    15 dp from the top (MapConfig.SELECTED_PIN_HEAD_FROM_TIP_DP above the tip).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="40.5dp"
+    android:viewportWidth="16"
+    android:viewportHeight="21.6">
+    <group
+        android:translateX="-4"
+        android:translateY="-1">
+        <path
+            android:fillColor="@color/map_selected_pin"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="1"
+            android:strokeLineJoin="round"
+            android:pathData="M12,2C8.13,2 5,5.13 5,9c0,5.25 7,13 7,13s7,-7.75 7,-13c0,-3.87 -3.13,-7 -7,-7z" />
+    </group>
+</vector>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AMOLED black + tiger orange (Phase 2). Every screen uses this one theme. -->
+    <style name="Theme.KeralaExplorer" parent="Base.Theme.KeralaExplorer" />
+
+    <!-- Always dark: the parent is the Material 3 dark theme, not DayNight, and there are no
+         values-night overrides, so the system's light or dark setting changes nothing.
+         Every Material 3 colour role is set here so no default (purple) role is left.
+         values-v27 overrides Theme.KeralaExplorer only, to add the navigation-bar icon
+         setting (API 27+); the roles stay here. -->
+    <style name="Base.Theme.KeralaExplorer" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Primary: tiger orange with black on it (9.0:1; white would be 2.3:1). -->
+        <item name="colorPrimary">@color/ke_tiger_orange</item>
+        <item name="colorOnPrimary">@color/ke_black</item>
+        <item name="colorPrimaryContainer">@color/ke_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/ke_on_primary_container</item>
+        <item name="colorPrimaryInverse">@color/ke_primary_inverse</item>
+        <item name="colorPrimaryFixed">@color/ke_primary_fixed</item>
+        <item name="colorPrimaryFixedDim">@color/ke_primary_fixed_dim</item>
+        <item name="colorOnPrimaryFixed">@color/ke_on_primary_fixed</item>
+        <item name="colorOnPrimaryFixedVariant">@color/ke_on_primary_fixed_variant</item>
+
+        <!-- Secondary: lighter orange (filter chips, progress tracks). -->
+        <item name="colorSecondary">@color/ke_secondary</item>
+        <item name="colorOnSecondary">@color/ke_black</item>
+        <item name="colorSecondaryContainer">@color/ke_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/ke_on_secondary_container</item>
+        <item name="colorSecondaryFixed">@color/ke_secondary_fixed</item>
+        <item name="colorSecondaryFixedDim">@color/ke_secondary_fixed_dim</item>
+        <item name="colorOnSecondaryFixed">@color/ke_on_secondary_fixed</item>
+        <item name="colorOnSecondaryFixedVariant">@color/ke_on_secondary_fixed_variant</item>
+
+        <!-- Tertiary: warm sand (time-picker AM/PM and other tertiary accents). -->
+        <item name="colorTertiary">@color/ke_tertiary</item>
+        <item name="colorOnTertiary">@color/ke_black</item>
+        <item name="colorTertiaryContainer">@color/ke_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/ke_on_tertiary_container</item>
+        <item name="colorTertiaryFixed">@color/ke_tertiary_fixed</item>
+        <item name="colorTertiaryFixedDim">@color/ke_tertiary_fixed_dim</item>
+        <item name="colorOnTertiaryFixed">@color/ke_on_tertiary_fixed</item>
+        <item name="colorOnTertiaryFixedVariant">@color/ke_on_tertiary_fixed_variant</item>
+
+        <!-- Error: red, never orange. -->
+        <item name="colorError">@color/ke_error</item>
+        <item name="colorOnError">@color/ke_black</item>
+        <item name="colorErrorContainer">@color/ke_error_container</item>
+        <item name="colorOnErrorContainer">@color/ke_on_error_container</item>
+
+        <!-- Background and surfaces: AMOLED black screens; cards, sheets, menus and dialogs
+             step up through the surface tokens so they stay distinct from the background. -->
+        <item name="android:colorBackground">@color/ke_black</item>
+        <item name="colorOnBackground">@color/ke_text</item>
+        <item name="colorSurface">@color/ke_surface</item>
+        <item name="colorOnSurface">@color/ke_text</item>
+        <item name="colorSurfaceVariant">@color/ke_surface_3</item>
+        <item name="colorOnSurfaceVariant">@color/ke_text_secondary</item>
+        <item name="colorSurfaceDim">@color/ke_black</item>
+        <item name="colorSurfaceBright">@color/ke_surface_4</item>
+        <item name="colorSurfaceContainerLowest">@color/ke_black</item>
+        <item name="colorSurfaceContainerLow">@color/ke_surface</item>
+        <item name="colorSurfaceContainer">@color/ke_surface_2</item>
+        <item name="colorSurfaceContainerHigh">@color/ke_surface_3</item>
+        <item name="colorSurfaceContainerHighest">@color/ke_surface_4</item>
+        <item name="colorSurfaceInverse">@color/ke_text_secondary</item>
+        <item name="colorOnSurfaceInverse">@color/ke_surface_2</item>
+        <item name="colorOutline">@color/ke_outline</item>
+        <item name="colorOutlineVariant">@color/ke_divider</item>
+        <!-- No orange tint on raised surfaces: elevation is shown by the surface tokens. -->
+        <item name="elevationOverlayEnabled">false</item>
+
+        <!-- Text: white, secondary grey and muted grey (hints), dimmed when disabled. -->
+        <item name="android:textColorPrimary">@color/ke_fg_primary</item>
+        <item name="android:textColorSecondary">@color/ke_fg_secondary</item>
+        <item name="android:textColorTertiary">@color/ke_fg_hint</item>
+        <item name="android:textColorHint">@color/ke_fg_hint</item>
+
+        <!-- Cards without an explicit style (the register and account panels, the map's info
+             cards) are raised panels: see Widget.KeralaExplorer.CardView.Panel. List cards keep
+             ?attr/materialCardViewOutlinedStyle (#121212, #292929 outline). -->
+        <item name="materialCardViewStyle">@style/Widget.KeralaExplorer.CardView.Panel</item>
+
+        <!-- Light icons on the dark screens behind the transparent system bars. -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- Raised panel: Material 3's default (outlined) card, filled with the secondary surface
+         (#1C1C1C) instead of #121212. Shadows do not show on black, so the fill marks the
+         panel's edge; it matches the login panel (@color/auth_panel_background). Layouts that
+         set strokeWidth 0dp keep no outline. -->
+    <style name="Widget.KeralaExplorer.CardView.Panel" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainer</item>
+    </style>
+
+    <!-- Login panel: now a dark surface like every other panel (Phase 2), so the overlay adds
+         nothing; it is kept so the login layout's reference stays valid. -->
+    <style name="ThemeOverlay.KeralaExplorer.AuthPanel" parent="" />
+</resources>

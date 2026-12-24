@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Toolbar tag holding the selection count badge on compact windows (SelectionUi). -->
+    <item name="selectionBadge" type="id" />
+</resources>

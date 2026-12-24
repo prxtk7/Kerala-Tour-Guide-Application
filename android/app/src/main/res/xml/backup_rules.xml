@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and lower: the encrypted token file is excluded from backup
+     (TECHNICAL_DESIGN §A4). -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="auth_tokens.xml" />
+</full-backup-content>

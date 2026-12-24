@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Landscape phones: the 16:9 frame. -->
+<resources>
+    <item name="login_background_photo" type="drawable">@drawable/login_background_landscape</item>
+</resources>

@@ -1,0 +1,78 @@
+# --- Secrets and local environment --------------------------------------
+.env
+.env.*
+!.env.example
+secrets.properties
+local.properties
+
+# --- Python ---------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# --- Test, coverage and tool artifacts -------------------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# --- Local databases --------------------------------------------------------
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# --- Local-only photograph files --------------------------------------------
+# The project owner owns the backwater photograph and authorises its distribution
+# (PRODUCT_REQUIREMENTS §9.2, DEVELOPMENT_PLAN Q-04); the login copies in
+# android/app/src/main/res/drawable-nodpi/ are tracked. By owner decision the original
+# reference PNG and the homepage hero's debug derivatives stay local. Without them the
+# homepage hero falls back to black.
+docs/assets/reference/login_background_reference.png
+android/app/src/debug/res/drawable-nodpi/home_hero_*.jpg
+
+# --- Internal operator research (kept local, not published) -----------------
+# Operator contact details and unsent correspondence drafts are internal working notes.
+data/curation/operator_contact_research.md
+data/curation/operator_correspondence_drafts.md
+
+# --- IDEs and editors ------------------------------------------------------
+.idea/
+*.iml
+# Editor workspace settings stay local.
+.vscode/
+*.swp
+.claude/settings.local.json
+
+# --- Operating systems -------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Android / Gradle ------------------------------------------------------
+.gradle/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+# Signing keys must never be committed
+*.jks
+*.keystore

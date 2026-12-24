@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Section headings of the itinerary form (announced as headings in code). -->
+    <style name="TextAppearance.KeralaExplorer.FormHeading" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceTitleMedium</item>
+        <item name="android:layout_marginTop">24dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+    </style>
+
+    <!-- A field's error: text and icon, hidden until there is a problem (NFR-011). -->
+    <style name="Widget.KeralaExplorer.FieldError" parent="">
+        <item name="android:textAppearance">?attr/textAppearanceBodyMedium</item>
+        <item name="android:textColor">?attr/colorError</item>
+        <item name="android:drawablePadding">8dp</item>
+        <item name="drawableStartCompat">@drawable/ic_error</item>
+        <item name="android:visibility">gone</item>
+        <item name="android:layout_marginTop">4dp</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The "Approx. direct distance" line of a destination row on the request form (FR-041). -->
+    <item name="directDistance" type="id" />
+</resources>

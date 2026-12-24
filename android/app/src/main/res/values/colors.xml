@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AMOLED black + tiger orange design system (Phase 2). The app is always dark; there are
+         no night overrides. Contrast ratios (WCAG 2.x) are noted where text or icons sit on a
+         colour; every text pair is ≥ 4.5:1 and every component boundary ≥ 3:1. -->
+
+    <!-- Design tokens -->
+    <color name="ke_black">#000000</color>
+    <!-- Surfaces, lowest to highest. -->
+    <color name="ke_surface">#121212</color>
+    <color name="ke_surface_2">#1C1C1C</color>
+    <color name="ke_surface_3">#262626</color>
+    <color name="ke_surface_4">#2E2E2E</color>
+    <color name="ke_tiger_orange">#FF8C00</color>
+    <!-- Text: white 13.6–21:1, secondary 10.3–15.9:1, muted 5.2–8.0:1 on every surface. -->
+    <color name="ke_text">#FFFFFF</color>
+    <color name="ke_text_secondary">#E0E0E0</color>
+    <color name="ke_text_muted">#A0A0A0</color>
+    <!-- Decorative dividers and card edges only (not a boundary that must be seen). -->
+    <color name="ke_divider">#292929</color>
+    <!-- Field and button outlines: 4.0–6.3:1 on every surface. -->
+    <color name="ke_outline">#8C8C8C</color>
+
+    <!-- Semantic colours: distinct from tiger orange and from each other; always shown with
+         text and an icon, never by colour alone (NFR-011). -->
+    <!-- Error: red, 5.0–7.7:1 on every surface; black on it 7.7:1. Never orange. -->
+    <color name="ke_error">#FF6E6E</color>
+    <color name="ke_error_container">#5C1A1A</color>
+    <color name="ke_on_error_container">#FFDAD6</color>
+    <!-- Success: green, 6.8–10.4:1 on every surface. -->
+    <color name="ke_success">#81C784</color>
+    <!-- Warning: yellow, 9.6–14.9:1 on every surface. -->
+    <color name="ke_warning">#FFD54F</color>
+
+    <!-- Accent containers and tonal roles (on-colour contrast in brackets). -->
+    <color name="ke_primary_container">#5A3200</color>          <!-- #FFDCC0 on it: 8.6:1 -->
+    <color name="ke_on_primary_container">#FFDCC0</color>
+    <color name="ke_primary_inverse">#7A4200</color>            <!-- on #E0E0E0: 6.1:1 -->
+    <color name="ke_secondary">#FFB870</color>                  <!-- black on it: 12.3:1 -->
+    <color name="ke_secondary_container">#3D2A14</color>        <!-- #FFDDB8 on it: 10.6:1 -->
+    <color name="ke_on_secondary_container">#FFDDB8</color>
+    <color name="ke_tertiary">#D7C2A8</color>                   <!-- black on it: 12.2:1 -->
+    <color name="ke_tertiary_container">#3A3024</color>         <!-- #F3E3CC on it: 10.2:1 -->
+    <color name="ke_on_tertiary_container">#F3E3CC</color>
+    <!-- Fixed roles (same in every mode by definition). -->
+    <color name="ke_primary_fixed">#FFDCC0</color>
+    <color name="ke_primary_fixed_dim">#FFB877</color>
+    <color name="ke_on_primary_fixed">#2D1600</color>
+    <color name="ke_on_primary_fixed_variant">#6B3A00</color>
+    <color name="ke_secondary_fixed">#FFDDB8</color>
+    <color name="ke_secondary_fixed_dim">#E8BE8E</color>
+    <color name="ke_on_secondary_fixed">#2A1700</color>
+    <color name="ke_on_secondary_fixed_variant">#5C4127</color>
+    <color name="ke_tertiary_fixed">#F3E3CC</color>
+    <color name="ke_tertiary_fixed_dim">#D7C2A8</color>
+    <color name="ke_on_tertiary_fixed">#241A0E</color>
+    <color name="ke_on_tertiary_fixed_variant">#52443A</color>
+
+    <!-- Login, registration and account screens: AMOLED black behind the panel until the
+         photograph is cleared (PRODUCT_REQUIREMENTS §9.7, Q-04). Brand text on it: 21:1. -->
+    <color name="auth_background">@color/ke_black</color>
+    <color name="auth_on_background">@color/ke_text</color>
+    <!-- Login panel: an opaque dark surface (Phase 2, replacing the white panel of §9.4). The
+         secondary surface, not #121212, so the panel edge stays visible on black without a
+         stroke. Panel text: white 17.0:1, secondary 12.9:1, muted 6.5:1. -->
+    <color name="auth_panel_background">@color/ke_surface_2</color>
+
+    <!-- Map attribution chip: dark text on near-opaque white over any map colour (14.7:1).
+         Kept light on purpose: it sits on the light map tiles, not on the app's surfaces. -->
+    <color name="map_attribution_background">#F2FFFFFF</color>
+    <color name="map_attribution_text">#1F1F1F</color>
+    <!-- Marker colours, distinct from the base map; white outline for separation. -->
+    <color name="map_cluster">#1B6E5A</color>
+    <color name="map_point">#B3261E</color>
+    <!-- Numbered pin of a selected destination: orange-red; its white number reaches 4.8:1. -->
+    <color name="map_selected_pin">#D7301F</color>
+</resources>

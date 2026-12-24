@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Login background photograph (owner's own photograph, used in debug and release builds).
+     Portrait phones use the 9:16 derivative; landscape and ≥ 600 dp screens the 16:9 frame.
+     The files are byte copies of the homepage hero derivatives (PRODUCT_REQUIREMENTS §9.2). -->
+<resources>
+    <item name="login_background_photo" type="drawable">@drawable/login_background_portrait</item>
+</resources>

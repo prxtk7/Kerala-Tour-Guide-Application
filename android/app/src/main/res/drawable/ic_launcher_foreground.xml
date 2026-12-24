@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kerala Explorer launcher mark "Canopy on the Current": an asymmetric houseboat-inspired
+     canopy above a thick rising wave, separated by a transparent gap.
+     Original artwork drawn for Kerala Explorer from simple geometry; not traced or derived
+     from any photograph, logo or third-party image.
+     Adaptive-icon foreground: 108 x 108 dp canvas; the whole mark (wave stroke included)
+     stays inside the central 66 dp safe zone. Gaps must stay transparent because this
+     drawable is also the monochrome (themed icon) layer.
+     Geometry must match docs/brand/kerala-explorer-mark.svg exactly; verify with
+     docs/brand/tools/check_mark.py. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Canopy -->
+    <path
+        android:fillColor="@color/ke_tiger_orange"
+        android:pathData="M28,52 C29.5,45 36,39.5 46,38 C59,36.5 69,39 71.5,45.5 L72.5,52 Q50,49.5 28,52 Z" />
+
+    <!-- Current: stroked wave with round caps and joins -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M27.5,65.5 C33.5,61 39.5,61 45.5,64 C51.5,67 59,68.5 67,65.5 C74,63 79,57.5 83,51"
+        android:strokeWidth="7"
+        android:strokeColor="@color/ke_tiger_orange"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

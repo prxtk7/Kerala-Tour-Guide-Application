@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108">
+  <!-- Kerala Explorer launcher mark "Canopy on the Current". Original artwork drawn for
+       Kerala Explorer from simple geometry; not traced or derived from any photograph,
+       logo or third-party image. Canvas: Android adaptive icon, 108 x 108 dp; the mark
+       stays inside the central 66 dp safe zone. Single colour #FF8C00; gaps are
+       transparent (required for the monochrome / themed layer). -->
+  <path id="canopy" d="M28,52 C29.5,45 36,39.5 46,38 C59,36.5 69,39 71.5,45.5 L72.5,52 Q50,49.5 28,52 Z" fill="#FF8C00"/>
+  <path id="current" d="M27.5,65.5 C33.5,61 39.5,61 45.5,64 C51.5,67 59,68.5 67,65.5 C74,63 79,57.5 83,51" fill="none" stroke="#FF8C00" stroke-width="7.0"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

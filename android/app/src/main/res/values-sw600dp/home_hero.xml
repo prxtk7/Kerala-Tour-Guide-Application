@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablets and unfolded foldables, either orientation: the hero is wider than tall, so the
+     16:9 frame. (Smallest width outranks orientation, so this also wins over values-land.) -->
+<resources>
+    <item name="home_hero_photo" type="drawable">@drawable/home_hero_landscape</item>
+    <fraction name="home_hero_focus_x">72%</fraction>
+    <fraction name="home_hero_focus_y">64%</fraction>
+    <dimen name="home_hero_window_height">320dp</dimen>
+</resources>

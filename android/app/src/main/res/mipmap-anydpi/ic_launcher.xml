@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kerala Explorer launcher icon "Canopy on the Current" (adaptive icon, minSdk 26).
+     Background: AMOLED black. Foreground: Tiger Orange mark. The monochrome layer
+     (themed icons, Android 13+) reuses the foreground; only its alpha is used.
+     Master artwork and guidelines: docs/brand/. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ke_black" />
+    <foreground android:drawable="@drawable/ic_launcher_foreground" />
+    <monochrome android:drawable="@drawable/ic_launcher_foreground" />
+</adaptive-icon>
